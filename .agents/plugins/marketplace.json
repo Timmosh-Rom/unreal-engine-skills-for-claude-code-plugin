@@ -1,0 +1,12 @@
+{
+  "name": "timmosh-rom-unreal",
+  "plugins": [
+    {
+      "name": "unreal-engine-skills-for-claude-code",
+      "source": {
+        "source": "local",
+        "path": "./"
+      }
+    }
+  ]
+}

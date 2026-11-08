@@ -8,6 +8,7 @@
           {
             "type": "command",
             "command": "bash ${CLAUDE_PLUGIN_ROOT}/hooks/unreal-context.sh",
+            "commandWindows": "$ErrorActionPreference='Stop'; & 'C:/Program Files/Git/bin/bash.exe' (($env:PLUGIN_ROOT + '/hooks/unreal-context.sh').Replace('\\', '/')); exit $LASTEXITCODE",
             "timeout": 5
           }
         ]
