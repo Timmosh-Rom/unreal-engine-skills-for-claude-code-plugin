@@ -1,6 +1,6 @@
 # Expedition backpack
 
-Realistic hiking and survival backpack for a third-person character. One mesh, one material, real-world scale.
+Realistic hiking and survival backpack for a third-person character. One mesh, one material, real-world scale. LOD0 to LOD3 are 19,588 / 9,794 / 4,896 / 2,937 triangles. Static mesh, not skinned.
 
 | File | Use |
 |---|---|
@@ -10,6 +10,7 @@ Realistic hiking and survival backpack for a third-person character. One mesh, o
 | `Textures/T_ExpeditionBackpack_BC.png` | 4K base color |
 | `Textures/T_ExpeditionBackpack_N.png` | 4K normal, DirectX (green down), as Unreal expects |
 | `Textures/T_ExpeditionBackpack_ORM.png` | 4K occlusion (R), roughness (G), metallic (B) |
+| `Preview.png` | Render of the exported model |
 | `Source/` | Blender Python that generates everything |
 
 ## Unreal import
